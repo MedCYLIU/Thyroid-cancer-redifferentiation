@@ -1,0 +1,9 @@
+*.py text eol=lf
+*.md text eol=lf
+requirements.txt text eol=lf
+analysis/** -text
+posthoc/tables/** -text
+data/** -text
+data_discovery/** -text
+docs/** -text
+*.gz binary

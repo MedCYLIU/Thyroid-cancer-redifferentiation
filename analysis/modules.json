@@ -1,0 +1,37 @@
+{
+  "Thyroid_function": [
+    "TG",
+    "TPO",
+    "SLC5A5",
+    "SLC26A4",
+    "DIO1",
+    "DIO2",
+    "DUOX1",
+    "DUOX2"
+  ],
+  "MHC_II": [
+    "HLA-DRA",
+    "HLA-DRB1",
+    "HLA-DPA1",
+    "HLA-DPB1",
+    "HLA-DQA1",
+    "HLA-DQB1",
+    "CD74"
+  ],
+  "MHC_I": [
+    "HLA-A",
+    "HLA-B",
+    "HLA-C",
+    "B2M",
+    "TAP1",
+    "TAP2",
+    "TAPBP"
+  ],
+  "Immune_proxy": [
+    "PTPRC",
+    "CD3D",
+    "CD3E",
+    "CD79A",
+    "LST1"
+  ]
+}

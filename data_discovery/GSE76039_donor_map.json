@@ -1,0 +1,372 @@
+[
+  {
+    "GSM": "GSM2024824",
+    "PATIENT_ID": "p_105028",
+    "SAMPLE_ID": "s_JF_thy_001_P",
+    "OTHER_SAMPLE_ID": "105028T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024825",
+    "PATIENT_ID": "p_110036",
+    "SAMPLE_ID": "s_JF_thy_002_P",
+    "OTHER_SAMPLE_ID": "110036T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024826",
+    "PATIENT_ID": "p_110335",
+    "SAMPLE_ID": "s_JF_thy_003_P",
+    "OTHER_SAMPLE_ID": "110335T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024827",
+    "PATIENT_ID": "p_112841",
+    "SAMPLE_ID": "s_JF_thy_004_P",
+    "OTHER_SAMPLE_ID": "112841T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024828",
+    "PATIENT_ID": "p_112920",
+    "SAMPLE_ID": "s_JF_thy_005_P",
+    "OTHER_SAMPLE_ID": "112920T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024829",
+    "PATIENT_ID": "p_113093",
+    "SAMPLE_ID": "s_JF_thy_006_P",
+    "OTHER_SAMPLE_ID": "113093T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024830",
+    "PATIENT_ID": "p_113531",
+    "SAMPLE_ID": "s_JF_thy_007_P",
+    "OTHER_SAMPLE_ID": "113531T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024831",
+    "PATIENT_ID": "p_113694",
+    "SAMPLE_ID": "s_JF_thy_008_P",
+    "OTHER_SAMPLE_ID": "113694T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024832",
+    "PATIENT_ID": "p_115473",
+    "SAMPLE_ID": "s_JF_thy_009_P",
+    "OTHER_SAMPLE_ID": "115473T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024833",
+    "PATIENT_ID": "p_116236",
+    "SAMPLE_ID": "s_JF_thy_010_P",
+    "OTHER_SAMPLE_ID": "116236T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Recurrence",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "Neck"
+  },
+  {
+    "GSM": "GSM2024834",
+    "PATIENT_ID": "p_117108",
+    "SAMPLE_ID": "s_JF_thy_011_P",
+    "OTHER_SAMPLE_ID": "117108T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024835",
+    "PATIENT_ID": "p_117649",
+    "SAMPLE_ID": "s_JF_thy_012_P",
+    "OTHER_SAMPLE_ID": "117649T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Recurrence",
+    "SAMPLE_TYPE_DETAIL": "Recurrence/persistent metastasic tumor to lymph node",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024836",
+    "PATIENT_ID": "p_120338",
+    "SAMPLE_ID": "s_JF_thy_013_P",
+    "OTHER_SAMPLE_ID": "120338T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024837",
+    "PATIENT_ID": "p_120517",
+    "SAMPLE_ID": "s_JF_thy_014_P",
+    "OTHER_SAMPLE_ID": "120517T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Metastasis",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024838",
+    "PATIENT_ID": "p_121457",
+    "SAMPLE_ID": "s_JF_thy_015_P",
+    "OTHER_SAMPLE_ID": "121457T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024839",
+    "PATIENT_ID": "p_121707",
+    "SAMPLE_ID": "s_JF_thy_016_P",
+    "OTHER_SAMPLE_ID": "121707T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024840",
+    "PATIENT_ID": "p_15934",
+    "SAMPLE_ID": "s_JF_thy_017_P",
+    "OTHER_SAMPLE_ID": "15934T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024841",
+    "PATIENT_ID": "p_7207",
+    "SAMPLE_ID": "s_JF_thy_018_P",
+    "OTHER_SAMPLE_ID": "7207T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Recurrence",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024842",
+    "PATIENT_ID": "p_791",
+    "SAMPLE_ID": "s_JF_thy_019_P",
+    "OTHER_SAMPLE_ID": "791T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024843",
+    "PATIENT_ID": "p_3396",
+    "SAMPLE_ID": "s_JF_thy_020_P",
+    "OTHER_SAMPLE_ID": "3396T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Recurrence",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "Neck"
+  },
+  {
+    "GSM": "GSM2024844",
+    "PATIENT_ID": "p_4057",
+    "SAMPLE_ID": "s_JF_thy_021_P",
+    "OTHER_SAMPLE_ID": "4057T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024845",
+    "PATIENT_ID": "p_6294",
+    "SAMPLE_ID": "s_JF_thy_022_P",
+    "OTHER_SAMPLE_ID": "6294T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024846",
+    "PATIENT_ID": "p_6580",
+    "SAMPLE_ID": "s_JF_thy_023_P",
+    "OTHER_SAMPLE_ID": "6580T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024847",
+    "PATIENT_ID": "p_8866",
+    "SAMPLE_ID": "s_JF_thy_024_P",
+    "OTHER_SAMPLE_ID": "8866T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024848",
+    "PATIENT_ID": "p_9209",
+    "SAMPLE_ID": "s_JF_thy_025_P",
+    "OTHER_SAMPLE_ID": "9209T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024849",
+    "PATIENT_ID": "p_11742",
+    "SAMPLE_ID": "s_JF_thy_026_P",
+    "OTHER_SAMPLE_ID": "11742T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024850",
+    "PATIENT_ID": "p_104673",
+    "SAMPLE_ID": "s_JF_thy_027_P",
+    "OTHER_SAMPLE_ID": "104673T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024851",
+    "PATIENT_ID": "p_109121",
+    "SAMPLE_ID": "s_JF_thy_028_P",
+    "OTHER_SAMPLE_ID": "109121T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024852",
+    "PATIENT_ID": "p_112186",
+    "SAMPLE_ID": "s_JF_thy_029_P",
+    "OTHER_SAMPLE_ID": "112186T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024853",
+    "PATIENT_ID": "p_114123",
+    "SAMPLE_ID": "s_JF_thy_030_P",
+    "OTHER_SAMPLE_ID": "114123T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024854",
+    "PATIENT_ID": "p_115599",
+    "SAMPLE_ID": "s_JF_thy_031_P",
+    "OTHER_SAMPLE_ID": "115599T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024855",
+    "PATIENT_ID": "p_115718",
+    "SAMPLE_ID": "s_JF_thy_032_P",
+    "OTHER_SAMPLE_ID": "115718T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024856",
+    "PATIENT_ID": "p_116111",
+    "SAMPLE_ID": "s_JF_thy_033_P",
+    "OTHER_SAMPLE_ID": "116111T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "Primary (residual)",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024857",
+    "PATIENT_ID": "p_116621",
+    "SAMPLE_ID": "s_JF_thy_034_P",
+    "OTHER_SAMPLE_ID": "116621T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024858",
+    "PATIENT_ID": "p_122113",
+    "SAMPLE_ID": "s_JF_thy_035_P",
+    "OTHER_SAMPLE_ID": "122113T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Recurrence",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "Neck"
+  },
+  {
+    "GSM": "GSM2024859",
+    "PATIENT_ID": "p_122474",
+    "SAMPLE_ID": "s_JF_thy_036_P",
+    "OTHER_SAMPLE_ID": "122474T",
+    "CANCER_TYPE_DETAILED": "Poorly Differentiated Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Primary",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "NA"
+  },
+  {
+    "GSM": "GSM2024860",
+    "PATIENT_ID": "p_122964",
+    "SAMPLE_ID": "s_JF_thy_037_P",
+    "OTHER_SAMPLE_ID": "122964T",
+    "CANCER_TYPE_DETAILED": "Anaplastic Thyroid Carcinoma",
+    "SAMPLE_TYPE": "Recurrence",
+    "SAMPLE_TYPE_DETAIL": "NA",
+    "SITE_OF_RECURRENCE": "Neck"
+  }
+]

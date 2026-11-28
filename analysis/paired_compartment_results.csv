@@ -1,0 +1,3 @@
+comparison,n_pairs,median_difference_log2CPM,ci_low,ci_high,positive_pairs,p,family,q
+Myeloid cell minus malignant,11,6.515783981996779,5.986734542381719,7.695937434261657,11,0.0009765625,paired_compartments,0.0009765625
+B cell minus malignant,6,4.959715656213044,,,6,,paired_compartments,

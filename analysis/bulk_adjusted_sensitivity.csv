@@ -1,0 +1,29 @@
+cohort,subset,endpoint,n,partial_rho,ci_low,ci_high,covariates,interpretation
+GSE33630,All tumors,TSHR,60,0.5743236106888849,0.36825420662947506,0.7230608354857971,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,All tumors,MHC_II,60,-0.014041224283369598,-0.29579146044522986,0.28004974334014276,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,All tumors,CIITA,60,-0.06494710897630074,-0.30939965676286385,0.17982017634725797,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,All tumors,MHC_I,60,-0.08214141188393952,-0.3829946002226533,0.2197422037841893,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,ATC,TSHR,11,0.8342123635333861,0.2576434080518188,1.0,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,ATC,MHC_II,11,0.8741602862727041,0.40476443276328855,0.9728118656066905,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,ATC,CIITA,11,0.4824246726043045,-0.24815334743515685,0.9286247307750128,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,ATC,MHC_I,11,0.08442404474956433,-0.7151301309682055,0.7838032374424868,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,PTC,TSHR,49,0.5693142824202786,0.34762507761195566,0.7159985341682712,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,PTC,MHC_II,49,-0.0741373146956806,-0.3622087360552108,0.2166609492055169,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,PTC,CIITA,49,-0.08358285986890511,-0.36333876839053636,0.1700360221475867,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE33630,PTC,MHC_I,49,-0.09858790312216584,-0.4145293545164308,0.2008622449234704,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE65144,All tumors,TSHR,12,0.7065701827759083,0.0648081869587554,0.9548582267642101,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE65144,All tumors,MHC_II,12,0.10088437605560577,-0.5871232237298177,0.6844287541315975,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE65144,All tumors,CIITA,12,0.40204220056417306,-0.32457284693595645,0.8816706632395543,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE65144,All tumors,MHC_I,12,2.0361133657033502e-17,-0.6265932716372664,0.5822601947900223,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,All tumors,TSHR,37,0.34480363550004023,-0.10386905318817258,0.6563518286976687,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,All tumors,MHC_II,37,-0.018568398838065197,-0.3753968245713228,0.3577727393862587,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,All tumors,CIITA,37,-0.0817517529212212,-0.4759864138072806,0.27932362299224056,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,All tumors,MHC_I,37,-0.11895212244480766,-0.44099568380965376,0.25603485203531273,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,ATC,TSHR,20,0.5047125645041624,0.010359479691649477,0.8710559930302694,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,ATC,MHC_II,20,0.1141537043977265,-0.43383097930677367,0.614581447421082,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,ATC,CIITA,20,0.10960483544632525,-0.5158027529497721,0.6337661305783376,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,ATC,MHC_I,20,-0.2481801762391894,-0.591989037240029,0.20204014153819896,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,PDTC,TSHR,17,-0.0436661198652849,-0.561227888799534,0.5137494720860959,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,PDTC,MHC_II,17,0.1087982523130171,-0.51636103335945,0.5934549134366377,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,PDTC,CIITA,17,-0.35952846151288514,-0.6862170605879148,0.11087210052606453,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity
+GSE76039,PDTC,MHC_I,17,0.10736643423648143,-0.47867997823071157,0.5596315194125573,rank immune proxy; histology if pooled,sensitivity estimate; immune expression proxy is not tumor purity

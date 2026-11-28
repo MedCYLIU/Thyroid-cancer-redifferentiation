@@ -1,0 +1,24 @@
+geo_sample	geo_title	annotation_sample	donor_id	tissue_origin	histology	donor_diagnosis	age	sex	treatment	paired_tumor	n_annotated_cells	n_malignant	n_normal_epithelial	n_myeloid	n_B	n_T	primary_malignant_30_eligible	primary_exclusion_reason
+GSM5814574	PTC01	PTC01	PTC01	PTC255 tumor	PTC	differentiated papillary thyroid 	33	F	untreated		5543	3630	0	776	53	536	True	
+GSM5814575	PTC02	PTC02	PTC02	PTC285 tumor	PTC	differentiated papillary thyroid with 15% poor differitiated component	69	M	untreated		2855	0	0	41	931	1850	False	Fewer than 30 author-annotated malignant cells
+GSM5814576	PTC03	PTC03	PTC03	PTC286 tumor	PTC	differentiated papillary thyroid 	67	M	treated, 5 month of Dabrafenib/Trametinib		996	160	0	470	0	282	False	Pretreated tumor
+GSM5814577	NORM03	NORM03	PTC03	PTC286 adjacent normal	Normal	differentiated papillary thyroid 	67	M	treated, 5 month of Dabrafenib/Trametinib	PTC03	808	0	168	35	0	563	False	Normal context, not primary tumor comparison; Fewer than 30 author-annotated malignant cells
+GSM5814578	PTC04	PTC04	PTC04	PTC288 tumor	PTC	differentiated papillary thyroid 	15	F	untreated		2796	1601	0	781	0	197	True	
+GSM5814579	PTC05	PTC05	PTC05	PTC293 tumor	PTC	differentiated papillary thyroid 	23	F	untreated		2742	760	0	1126	20	761	True	
+GSM5814580	PTC06	PTC06	PTC06	PTC294 tumor	PTC	differentiated papillary thyroid 	40	M	untreated		3109	457	0	1585	57	841	True	
+GSM5814581	PTC07	PTC07	PTC07	PTC297 tumor	PTC	differentiated papillary thyroid 	32	F	untreated		6928	2696	31	2750	51	987	True	
+GSM5814582	NORM07	NORM07	PTC07	PTC297 adjacent normal	Normal	differentiated papillary thyroid 	32	F	untreated	PTC07	1812	0	165	316	42	1160	False	Normal context, not primary tumor comparison; Fewer than 30 author-annotated malignant cells
+GSM5814583	ATC08	ATC08	ATC08	ATC248 tumor	ATC	anaplastic thyroid cancer 	70	F	treated, 3 month of Atezolizumab/vermuafenib/cobimetinib		8994	235	0	28	171	8257	False	Pretreated tumor
+GSM5814584	ATC09	ATC09	ATC09	ATC265 tumor	ATC	anaplastic thyroid cancer 	51	F	untreated		2091	933	0	227	12	468	True	
+GSM5814585	ATC10	ATC10	ATC10	ATC267 tumor	ATC	anaplastic thyroid cancer 	68	M	untreated		6525	70	0	127	461	5717	True	
+GSM5814586	ATC11	ATC11	ATC11	ATC269 tumor	ATC	anaplastic thyroid cancer 	59	M	untreated		3226	200	0	794	43	2058	True	
+GSM5814587	ATC12	ATC12	ATC12	ATC273 tumor	ATC	anaplastic thyroid cancer 	51	F	untreated		1789	1395	0	167	0	200	True	
+GSM5814588	ATC13	ATC13	ATC13	ATC275 tumor	ATC	anaplastic thyroid cancer 	69	F	untreated		5017	3824	0	691	0	258	True	
+GSM5814589	ATC14	ATC14	ATC14	ATC287 tumor	ATC	anaplastic thyroid cancer 	59	M	untreated		2174	23	0	1863	27	225	False	Fewer than 30 author-annotated malignant cells
+GSM5814590	ATC15	ATC15	ATC15	ATC295 tumor	ATC	anaplastic thyroid cancer 	48	F	untreated		2049	56	0	255	104	1576	True	
+GSM5814591	ATC17	ATC17	ATC17	ATC307 tumor	ATC	anaplastic thyroid cancer 	57	F	untreated		2071	9	0	261	63	1634	False	Fewer than 30 author-annotated malignant cells
+GSM5814592	ATC18	ATC18T	ATC18	ATC309 tumor	ATC	anaplastic thyroid cancer 	65	F	untreated		4417	0	0	379	195	3543	False	Fewer than 30 author-annotated malignant cells
+GSM5814593	NORM18	NORM18	ATC18	ATC309 adjacent normal	Normal	anaplastic thyroid cancer 	65	F	untreated	ATC18	2476	0	127	65	758	1405	False	Normal context, not primary tumor comparison; Fewer than 30 author-annotated malignant cells
+GSM5814594	NORM19	NORM19	PTC19	TC259 normal thyroid	Normal	thymic cancer	53	F	untreated		1170	0	297	54	228	465	False	Normal context, not primary tumor comparison; Fewer than 30 author-annotated malignant cells
+GSM5814595	NORM20	NORM20	PTC20	PTC278 adjacent normal	Normal	differentiated papillary thyroid 	37	F	untreated		1989	0	29	79	551	1264	False	Normal context, not primary tumor comparison; Fewer than 30 author-annotated malignant cells
+GSM5814596	NORM21	NORM21	PTC21	PTC283 adjacent normal	Normal	differentiated papillary thyroid 	47	F	untreated		254	0	9	26	4	204	False	Normal context, not primary tumor comparison; Fewer than 30 author-annotated malignant cells

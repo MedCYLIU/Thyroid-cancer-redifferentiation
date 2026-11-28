@@ -1,0 +1,27 @@
+{
+  "dataset": "GSE76039",
+  "samples": 37,
+  "histology": {
+    "ATC": 20,
+    "PDTC": 17
+  },
+  "raw_quantiles": [
+    2.261387462,
+    2.261387462,
+    2.828449039,
+    12.345327156600002,
+    15.95395039
+  ],
+  "transform": "none; author log-scale expression retained",
+  "processed_probes": 54675,
+  "selected_probes": 119,
+  "genes_available": 44,
+  "missing_planned_genes": [],
+  "data_processing": [
+    "gcRMA method"
+  ],
+  "pubmed_ids": [
+    "26878173",
+    "33654411"
+  ]
+}

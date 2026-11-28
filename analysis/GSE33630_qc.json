@@ -1,0 +1,28 @@
+{
+  "dataset": "GSE33630",
+  "samples": 105,
+  "histology": {
+    "ATC": 11,
+    "PTC": 49,
+    "Normal": 45
+  },
+  "raw_quantiles": [
+    2.314936079,
+    2.81477385156,
+    5.544598895,
+    11.924657734599997,
+    14.78932716
+  ],
+  "transform": "none; author log-scale expression retained",
+  "processed_probes": 54675,
+  "selected_probes": 119,
+  "genes_available": 44,
+  "missing_planned_genes": [],
+  "data_processing": [
+    "CEL files were normalized with RMA using the affy Bioconductor package"
+  ],
+  "pubmed_ids": [
+    "22266856",
+    "22828612"
+  ]
+}

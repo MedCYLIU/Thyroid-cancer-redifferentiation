@@ -1,0 +1,27 @@
+Exploratory secondary analysis plan, recorded 22 November 2026 before expression results were inspected.
+
+Purpose
+Assess whether thyroid lineage expression, TSHR transcript abundance and antigen-presentation programs are interchangeable transcriptomic measurements. The review hypothesis is mechanistic; these untreated observational datasets can examine transcript coupling and cellular origin, not pharmacological reversibility, protein abundance, peptide presentation, killing, treatment timing or clinical benefit.
+
+Dataset selection
+GSE193581 is prioritized because public processed single-cell expression and original cell-type annotations are available across differentiated and anaplastic thyroid tumors. GSE33630 is prioritized as an independent bulk tissue comparison containing PTC, ATC and normal thyroid. GSE65144 is a secondary platform-matched ATC/normal cohort, if suitable processed data and metadata are available. Inclusion is based on assay, disease context, metadata and public accessibility, not association direction or significance. Record exclusions, donor relationships and amendments before inference.
+
+Measurements fixed before analysis
+A compact thyroid-function module: TG, TPO, SLC5A5, SLC26A4, DIO1, DIO2, DUOX1, DUOX2. This is an analyst-defined module, not the validated TCGA thyroid differentiation score. TSHR is excluded from the module to avoid part-whole correlation.
+MHC-II expression module: HLA-DRA, HLA-DRB1, HLA-DPA1, HLA-DPB1, HLA-DQA1, HLA-DQB1, CD74. CIITA is assessed separately. This module measures transcript abundance, not functional peptide presentation.
+MHC-I processing module: HLA-A, HLA-B, HLA-C, B2M, TAP1, TAP2, TAPBP.
+Bulk immune-composition proxy: PTPRC, CD3D, CD3E, CD79A, LST1. It is a descriptive expression proxy, not a validated purity estimate.
+Secondary markers: IFNGR1, IFNGR2, JAK1, JAK2, STAT1, IRF1, EZH2, PAX8, NKX2-1, FOXE1, POSTN, COL1A1, CXCL8, CSF1, CCL2. No discovery-based selection or prognostic signature fitting.
+
+Units and processing
+For single-cell data, reuse the original annotations and documented QC. The inferential unit is the donor, not each cell. Use annotated malignant/thyroid epithelial populations only after annotation meaning is verified. Aggregate counts by donor and cell compartment; compute log2(CPM+1) using all retained genes as the library denominator. Require at least 30 annotated cells per donor/compartment for the primary analysis, repeat at 50 and 100 where feasible. Report cell counts and any absent genes. Do not fit patient-level comparisons if disease groups cannot be assigned confidently. Do not infer malignant status from a new ad hoc marker cutoff.
+For bulk data, retain the author's processed normalization. Inspect metadata and quantiles before deciding whether a log2 transform is needed; record the choice. Map only unambiguous GPL570 probe-to-gene annotations and collapse multiple probes by their median. Compute module means after within-cohort gene standardization; require at least 75% gene availability. Do not concatenate normalized values across cohorts or perform inappropriate batch correction. Normal thyroid is descriptive context; correlations primarily use tumor samples and are also stratified by histology.
+
+Primary analyses
+1. Donor-level malignant/thyroid epithelial pseudobulk correlations of the lineage module with TSHR, MHC-II, CIITA and MHC-I; show histology and stratified estimates where sample size permits.
+2. Paired donor-level MHC-II module abundance across malignant/thyroid epithelium and antigen-presenting immune compartments. Report all qualifying donors and effect direction.
+3. Bulk tumor correlations of the lineage module with TSHR, MHC-II, CIITA and MHC-I, with within-histology and immune-proxy-adjusted sensitivity analyses. Normal/ATC contrasts are secondary descriptive analyses, never evidence of a longitudinal transition.
+
+Statistics and displays
+Spearman correlations; two-sided permutation p values where practical, 10000 permutations with fixed seed. Bootstrap 95% confidence intervals resampling donors, 2000 draws, and leave-one-donor-out sensitivity. Avoid inferential correlation claims for n<8; display n and descriptive estimates instead. Benjamini-Hochberg adjustment within prespecified related comparison families; retain every tested endpoint, including null and contrary findings. Paired compartment analyses use paired effect summaries and a two-sided paired test with reported n. Mark all analyses as exploratory; no clinical cutoffs, causal estimates or survival prediction.
+Figures should show sample-level points, sample counts and uncertainty, with a restrained consistent palette. Supply all derived tables, metadata, analysis code, software versions, original file URLs and checksums. Summarize limitations in main text and supplement.

@@ -1,0 +1,269 @@
+[
+  {
+    "accession": "GSE193581",
+    "priority": "Primary single-cell cohort",
+    "n_specimens": 23,
+    "n_donors": 20,
+    "types": {
+      "PTC tumor": 7,
+      "ATC tumor": 10,
+      "normal thyroid specimens": 6
+    },
+    "files": [
+      {
+        "file": "GSE193581_celltype_annotation.txt.gz",
+        "bytes": 414440,
+        "role": "Broad cell labels and sample-tagged barcodes",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193581/suppl/GSE193581_celltype_annotation.txt.gz"
+      },
+      {
+        "file": "GSE193581_RAW.tar",
+        "bytes": 188917760,
+        "role": "23 processed tissue UMI count tables",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193581/suppl/GSE193581_RAW.tar"
+      }
+    ],
+    "citation_doi": "10.1172/JCI169653",
+    "caveats": [
+      "32 GEO samples include 9 cell-line bulk samples; exclude those from tissue analysis.",
+      "Two pretreated tumors; see sample map.",
+      "Three normal/tumor pairs; total 20 unique tissue donors.",
+      "Malignant annotation partly uses differentiation features.",
+      "No paired pre/post treatment tissue and no separately deposited ATC spatial regions."
+    ],
+    "repository_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193581",
+    "access": "Public processed files, no account or access request needed; raw-read exceptions noted per dataset.",
+    "license": "No dataset-specific license identified in GEO record; do not assign CC0/CC BY by assumption. Cite accession and original study. JCI169653 article and supplement are CC BY 4.0."
+  },
+  {
+    "accession": "GSE33630",
+    "priority": "Independent bulk cohort",
+    "n_specimens": 105,
+    "n_donors": 61,
+    "donor_count_basis": "50 clinical Bank IDs across 49 PTC/45 normal samples, plus 11 separate ATC samples; 44 normal/PTC pairs.",
+    "types": {
+      "PTC": 49,
+      "ATC": 11,
+      "normal": 45
+    },
+    "platform": "GPL570",
+    "processed_scale": "RMA, already log2",
+    "files": [
+      {
+        "file": "GSE33630_series_matrix.txt.gz",
+        "bytes": 31398276,
+        "role": "Processed expression",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE33nnn/GSE33630/matrix/GSE33630_series_matrix.txt.gz"
+      },
+      {
+        "file": "GSE33630_clinical-annotation.txt.gz",
+        "bytes": 2909,
+        "role": "Clinical annotation, donor Bank ID",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE33nnn/GSE33630/suppl/GSE33630_clinical-annotation.txt.gz"
+      }
+    ],
+    "citation_pmids": [
+      "22266856",
+      "22828612"
+    ],
+    "caveats": [
+      "Juvenile/young adult PTC cohort; source and age confound histology.",
+      "One clinical-table row lacks GSM and is absent from expression matrix.",
+      "Bulk MHC-II may reflect infiltrating cells."
+    ],
+    "repository_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE33630",
+    "access": "Public processed files, no account or access request needed; raw-read exceptions noted per dataset.",
+    "license": "No dataset-specific license identified in GEO record; do not assign CC0/CC BY by assumption. Cite accession and original study. JCI169653 article and supplement are CC BY 4.0."
+  },
+  {
+    "accession": "GSE65144",
+    "priority": "Independent bulk sensitivity cohort",
+    "n_specimens": 25,
+    "n_donors": 23,
+    "donor_count_basis": "12 tumors plus 13 normals minus two explicitly matched pairs; remaining records marked unmatched.",
+    "types": {
+      "ATC": 12,
+      "normal": 13
+    },
+    "platform": "GPL570",
+    "processed_scale": "MAS5 linear intensity; log2(x+1) appropriate before standardized module means",
+    "files": [
+      {
+        "file": "GSE65144_series_matrix.txt.gz",
+        "bytes": 5940070,
+        "role": "Processed expression and sample matching metadata",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE65nnn/GSE65144/matrix/GSE65144_series_matrix.txt.gz"
+      }
+    ],
+    "citation_pmids": [
+      "25675381"
+    ],
+    "caveats": [
+      "Only T14/N14 and T16/N16 are paired; other shared number suffixes do not indicate pairing.",
+      "No PTC comparator; tumor-only inference has 12 ATCs."
+    ],
+    "repository_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65144",
+    "access": "Public processed files, no account or access request needed; raw-read exceptions noted per dataset.",
+    "license": "No dataset-specific license identified in GEO record; do not assign CC0/CC BY by assumption. Cite accession and original study. JCI169653 article and supplement are CC BY 4.0."
+  },
+  {
+    "accession": "GSE232237",
+    "priority": "Secondary single-cell candidate; labels not available in GEO file list",
+    "n_specimens": 12,
+    "n_donors": 12,
+    "donor_count_basis": "12 distinct deposited case IDs, each with one tissue; original GEO summary additionally mentions 3 normals that are not in deposited sample list.",
+    "types": {
+      "PTC": 7,
+      "ATC": 5
+    },
+    "files": [
+      {
+        "file": "GSE232237_RAW.tar",
+        "reported_size": "224.5 MB",
+        "role": "Processed per-case TSV counts; no author cell-label file listed",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232237/suppl/GSE232237_RAW.tar"
+      }
+    ],
+    "citation_pmids": [
+      "38331894"
+    ],
+    "caveats": [
+      "Do not report 15 downloadable specimens.",
+      "Requires original cell annotations or prespecified independent annotation.",
+      "Case names AT17 etc. are study-local and do not establish overlap with GSE193581."
+    ],
+    "repository_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232237",
+    "access": "Public processed files, no account or access request needed; raw-read exceptions noted per dataset.",
+    "license": "No dataset-specific license identified in GEO record; do not assign CC0/CC BY by assumption. Cite accession and original study. JCI169653 article and supplement are CC BY 4.0."
+  },
+  {
+    "accession": "GSE182416",
+    "priority": "Normal context only, with public labels",
+    "n_specimens": 7,
+    "n_donors": 7,
+    "types": {
+      "normal thyroid tissue": 7
+    },
+    "files": [
+      {
+        "file": "GSE182416_Thyroid_normal_7samples_54726cells_raw_count.txt.gz",
+        "reported_size": "133.1 MB",
+        "role": "Processed counts",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182416/suppl/GSE182416_Thyroid_normal_7samples_54726cells_raw_count.txt.gz"
+      },
+      {
+        "file": "GSE182416_Thyroid_normal_7samples_metadata.txt.gz",
+        "reported_size": "356.3 KB",
+        "role": "Cell metadata",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182416/suppl/GSE182416_Thyroid_normal_7samples_metadata.txt.gz"
+      }
+    ],
+    "caveats": [
+      "All seven donors are women; six have PTC and one follicular adenoma in sample clinical metadata. Normal tissue is not a healthy-volunteer cohort.",
+      "Processed data are public; raw reads are available on request for confidentiality.",
+      "Potential normal-case overlap with GSE232237 is not resolved.",
+      "Filtered cell count 54,726; summary contains discrepant 54,762."
+    ],
+    "repository_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE182416",
+    "access": "Public processed files, no account or access request needed; raw-read exceptions noted per dataset.",
+    "license": "No dataset-specific license identified in GEO record; do not assign CC0/CC BY by assumption. Cite accession and original study. JCI169653 article and supplement are CC BY 4.0."
+  },
+  {
+    "accession": "GSE184362",
+    "priority": "Broader PTC context; larger archive, original labels require retrieval",
+    "n_specimens": 23,
+    "n_donors": 11,
+    "types": {
+      "primary tumor": 7,
+      "paratumor": 6,
+      "lymph node metastasis": 8,
+      "subcutaneous metastasis": 2
+    },
+    "files": [
+      {
+        "file": "GSE184362_RAW.tar",
+        "reported_size": "925.8 MB",
+        "role": "Processed 10X MTX/TSV files",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184362/suppl/GSE184362_RAW.tar"
+      }
+    ],
+    "citation_pmids": [
+      "34663816",
+      "36523593",
+      "38609408"
+    ],
+    "caveats": [
+      "Patient IDs explicit in metadata; repeated lesions cannot be independent replicates.",
+      "Patients 4,6,7,11 have treatment histories; primary tumor specimens are untreated.",
+      "Raw sequencing archive HRA001107; no public original cell-type label file listed on GEO."
+    ],
+    "repository_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE184362",
+    "access": "Public processed files, no account or access request needed; raw-read exceptions noted per dataset.",
+    "license": "No dataset-specific license identified in GEO record; do not assign CC0/CC BY by assumption. Cite accession and original study. JCI169653 article and supplement are CC BY 4.0."
+  },
+  {
+    "accession": "GSE191288",
+    "priority": "Small bilateral PTC case series",
+    "n_specimens": 7,
+    "n_donors": 4,
+    "types": {
+      "bilateral PTC tumors": 6,
+      "normal thyroid": 1
+    },
+    "files": [
+      {
+        "file": "GSE191288_RAW.tar",
+        "reported_size": "153.8 MB",
+        "role": "Processed H5 files",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE191nnn/GSE191288/suppl/GSE191288_RAW.tar"
+      }
+    ],
+    "citation_pmids": [
+      "35515000"
+    ],
+    "caveats": [
+      "Three PTC donors each contribute two lobes; analysis must block or aggregate by donor.",
+      "No ATC; insufficient for powered cross-histology assessment."
+    ],
+    "repository_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE191288",
+    "access": "Public processed files, no account or access request needed; raw-read exceptions noted per dataset.",
+    "license": "No dataset-specific license identified in GEO record; do not assign CC0/CC BY by assumption. Cite accession and original study. JCI169653 article and supplement are CC BY 4.0."
+  },
+  {
+    "accession": "GSE76039",
+    "priority": "Advanced-disease bulk cohort added on metadata before association testing",
+    "n_specimens": 37,
+    "n_donors": 37,
+    "donor_count_basis": "37 GEO sample IDs matched 37 distinct PATIENT_IDs in original-study cBioPortal metadata; Supplementary Table9 also contains 37 unique tumor IDs.",
+    "types": {
+      "ATC": 20,
+      "PDTC": 17
+    },
+    "sample_types": {
+      "Primary including one residual": 30,
+      "Recurrence": 6,
+      "Metastasis": 1
+    },
+    "platform": "GPL570",
+    "processed_scale": "gcRMA, already log2",
+    "files": [
+      {
+        "file": "GSE76039_series_matrix.txt.gz",
+        "bytes": 7240015,
+        "role": "Processed expression",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE76nnn/GSE76039/matrix/GSE76039_series_matrix.txt.gz"
+      }
+    ],
+    "repository_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76039",
+    "citation_doi": "10.1172/JCI85271",
+    "access": "Processed GEO data publicly downloadable without account.",
+    "license": "No dataset-specific license assigned here; cite GEO and original study. cBioPortal file used only for publicly released sample-to-patient mapping.",
+    "caveats": [
+      "Not a uniformly untreated primary-tumor cohort.",
+      "Sample IDs ending _P do not establish primary origin; use explicit metadata.",
+      "Strict Primary excluding residual subset: 17 ATC and 12 PDTC.",
+      "No repeated donor within deposited 37 samples.",
+      "Source article directly documents substantial variable macrophage infiltration, making bulk MHC-II cell origin ambiguous."
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE33nnn/GSE33630/suppl/GSE33630_clinical-annotation.txt.gz",
+    "file": "GSE33630_clinical-annotation.txt.gz",
+    "retrieved_utc": "2026-11-23T04:28:39.850367+00:00",
+    "bytes": 2909,
+    "sha256": "02f6f32853fbe81e1e80b18a275fa1e4661658539516b9237fd02387eed659d8"
+  },
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232237/soft/GSE232237_family.soft.gz",
+    "file": "GSE232237_family.soft.gz",
+    "retrieved_utc": "2026-11-23T04:28:39.768476+00:00",
+    "bytes": 2366,
+    "sha256": "01cd7e34de162f617a73002f1198efc7d464b649d6e20094f862341ed704040b"
+  },
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182416/soft/GSE182416_family.soft.gz",
+    "file": "GSE182416_family.soft.gz",
+    "retrieved_utc": "2026-11-23T04:28:39.841918+00:00",
+    "bytes": 2738,
+    "sha256": "34361dfa8cc3312a6a2d10ec8a9c8d536db4625f91b390c92b221c8363bdb9cf"
+  },
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184362/soft/GSE184362_family.soft.gz",
+    "file": "GSE184362_family.soft.gz",
+    "retrieved_utc": "2026-11-23T04:28:39.741068+00:00",
+    "bytes": 4513,
+    "sha256": "38cd819465d6c9f6ed18f0b6a3dd9ba58a12f772f5c64bceaffc670e39c7b7cd"
+  },
+  {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE191nnn/GSE191288/soft/GSE191288_family.soft.gz",
+    "file": "GSE191288_family.soft.gz",
+    "retrieved_utc": "2026-11-23T04:28:41.009056+00:00",
+    "bytes": 3667,
+    "sha256": "7209eedb6bf1ec396872206be55b9329c23a871ecd44107efd213ab5f70dfb7b"
+  }
+]

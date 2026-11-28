@@ -1,0 +1,38 @@
+sample,title,histology,characteristics
+GSM2024824,s_JF_thy_001_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024825,s_JF_thy_002_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024826,s_JF_thy_003_P,ATC,gender: male | tissue: Thyroid | tumor type: Primary
+GSM2024827,s_JF_thy_004_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024828,s_JF_thy_005_P,PDTC,gender: male | tissue: Thyroid | tumor type: Primary
+GSM2024829,s_JF_thy_006_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024830,s_JF_thy_007_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024831,s_JF_thy_008_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024832,s_JF_thy_009_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024833,s_JF_thy_010_P,PDTC,gender: female | tissue: Thyroid | tumor type: Recurrent tumor in neck
+GSM2024834,s_JF_thy_011_P,ATC,gender: male | tissue: Thyroid | tumor type: Primary
+GSM2024835,s_JF_thy_012_P,PDTC,gender: female | tissue: Thyroid | tumor type: Recurrent/persistent metastasic tumor to lymph node
+GSM2024836,s_JF_thy_013_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024837,s_JF_thy_014_P,ATC,gender: female | tissue: Thyroid | tumor type: Metastasis
+GSM2024838,s_JF_thy_015_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024839,s_JF_thy_016_P,ATC,gender: male | tissue: Thyroid | tumor type: Primary
+GSM2024840,s_JF_thy_017_P,ATC,gender: male | tissue: Thyroid | tumor type: Primary
+GSM2024841,s_JF_thy_018_P,PDTC,gender: female | tissue: Thyroid | tumor type: Recurrent tumor
+GSM2024842,s_JF_thy_019_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024843,s_JF_thy_020_P,PDTC,gender: female | tissue: Thyroid | tumor type: Recurrent tumor in neck
+GSM2024844,s_JF_thy_021_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024845,s_JF_thy_022_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024846,s_JF_thy_023_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024847,s_JF_thy_024_P,ATC,gender: male | tissue: Thyroid | tumor type: Primary
+GSM2024848,s_JF_thy_025_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024849,s_JF_thy_026_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024850,s_JF_thy_027_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024851,s_JF_thy_028_P,ATC,gender: male | tissue: Thyroid | tumor type: Primary
+GSM2024852,s_JF_thy_029_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024853,s_JF_thy_030_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024854,s_JF_thy_031_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024855,s_JF_thy_032_P,PDTC,gender: male | tissue: Thyroid | tumor type: Primary
+GSM2024856,s_JF_thy_033_P,PDTC,gender: female | tissue: Thyroid | tumor type: Primary (residual)
+GSM2024857,s_JF_thy_034_P,ATC,gender: female | tissue: Thyroid | tumor type: Primary
+GSM2024858,s_JF_thy_035_P,ATC,gender: male | tissue: Thyroid | tumor type: Recurrent tumor in neck
+GSM2024859,s_JF_thy_036_P,PDTC,gender: male | tissue: Thyroid | tumor type: Primary
+GSM2024860,s_JF_thy_037_P,ATC,gender: female | tissue: Thyroid | tumor type: Recurrent tumor in neck

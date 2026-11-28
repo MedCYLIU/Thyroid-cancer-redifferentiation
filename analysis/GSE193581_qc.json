@@ -1,0 +1,434 @@
+[
+  {
+    "sample": "PTC01",
+    "source_sample": "PTC01",
+    "raw_cells": 5543,
+    "annotated_cells": 5543,
+    "gene_rows": 38224,
+    "median_UMI": 4457.0,
+    "median_detected_genes": 1671.0,
+    "median_mito_fraction": 0.04291977540189216,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Malignant cell": 3630,
+      "NK cell": 156,
+      "T cell": 536,
+      "Fibroblast": 126,
+      "B cell": 53,
+      "Myeloid cell": 776,
+      "Endothelial cell": 266
+    }
+  },
+  {
+    "sample": "PTC02",
+    "source_sample": "PTC02",
+    "raw_cells": 2855,
+    "annotated_cells": 2855,
+    "gene_rows": 38224,
+    "median_UMI": 6158.0,
+    "median_detected_genes": 1687.0,
+    "median_mito_fraction": 0.08447488584474885,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "B cell": 931,
+      "T cell": 1850,
+      "NK cell": 33,
+      "Myeloid cell": 41
+    }
+  },
+  {
+    "sample": "PTC03",
+    "source_sample": "PTC03",
+    "raw_cells": 996,
+    "annotated_cells": 996,
+    "gene_rows": 38224,
+    "median_UMI": 4717.5,
+    "median_detected_genes": 1670.0,
+    "median_mito_fraction": 0.11107702794819359,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Myeloid cell": 470,
+      "Malignant cell": 160,
+      "T cell": 282,
+      "NK cell": 58,
+      "Fibroblast": 26
+    }
+  },
+  {
+    "sample": "NORM03",
+    "source_sample": "NORM03",
+    "raw_cells": 808,
+    "annotated_cells": 808,
+    "gene_rows": 38224,
+    "median_UMI": 5064.5,
+    "median_detected_genes": 1598.0,
+    "median_mito_fraction": 0.07285087719914299,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "T cell": 563,
+      "Epithelial cell": 168,
+      "NK cell": 42,
+      "Myeloid cell": 35
+    }
+  },
+  {
+    "sample": "PTC04",
+    "source_sample": "PTC04",
+    "raw_cells": 2796,
+    "annotated_cells": 2796,
+    "gene_rows": 38224,
+    "median_UMI": 7939.0,
+    "median_detected_genes": 2353.0,
+    "median_mito_fraction": 0.11397150252800155,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Malignant cell": 1601,
+      "Fibroblast": 60,
+      "Myeloid cell": 781,
+      "T cell": 197,
+      "Endothelial cell": 103,
+      "NK cell": 54
+    }
+  },
+  {
+    "sample": "PTC05",
+    "source_sample": "PTC05",
+    "raw_cells": 2742,
+    "annotated_cells": 2742,
+    "gene_rows": 38224,
+    "median_UMI": 12912.0,
+    "median_detected_genes": 3063.0,
+    "median_mito_fraction": 0.07690933165946567,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Malignant cell": 760,
+      "T cell": 761,
+      "Myeloid cell": 1126,
+      "NK cell": 44,
+      "B cell": 20,
+      "Fibroblast": 16,
+      "Endothelial cell": 15
+    }
+  },
+  {
+    "sample": "PTC06",
+    "source_sample": "PTC06",
+    "raw_cells": 3109,
+    "annotated_cells": 3109,
+    "gene_rows": 38224,
+    "median_UMI": 9862.0,
+    "median_detected_genes": 2705.0,
+    "median_mito_fraction": 0.09209597741707834,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Myeloid cell": 1585,
+      "T cell": 841,
+      "Malignant cell": 457,
+      "B cell": 57,
+      "NK cell": 138,
+      "Endothelial cell": 31
+    }
+  },
+  {
+    "sample": "PTC07",
+    "source_sample": "PTC07",
+    "raw_cells": 6928,
+    "annotated_cells": 6928,
+    "gene_rows": 38224,
+    "median_UMI": 9426.0,
+    "median_detected_genes": 2684.5,
+    "median_mito_fraction": 0.0613950853204044,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Malignant cell": 2696,
+      "Myeloid cell": 2750,
+      "T cell": 987,
+      "Fibroblast": 71,
+      "NK cell": 128,
+      "Endothelial cell": 214,
+      "Epithelial cell": 31,
+      "B cell": 51
+    }
+  },
+  {
+    "sample": "NORM07",
+    "source_sample": "NORM07",
+    "raw_cells": 1812,
+    "annotated_cells": 1812,
+    "gene_rows": 38224,
+    "median_UMI": 5493.5,
+    "median_detected_genes": 1786.5,
+    "median_mito_fraction": 0.09114088389635575,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "NK cell": 100,
+      "T cell": 1160,
+      "Endothelial cell": 29,
+      "Epithelial cell": 165,
+      "Myeloid cell": 316,
+      "B cell": 42
+    }
+  },
+  {
+    "sample": "ATC08",
+    "source_sample": "ATC08",
+    "raw_cells": 8994,
+    "annotated_cells": 8994,
+    "gene_rows": 38224,
+    "median_UMI": 3295.0,
+    "median_detected_genes": 1316.0,
+    "median_mito_fraction": 0.07084064519058358,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "T cell": 8257,
+      "Malignant cell": 235,
+      "NK cell": 248,
+      "B cell": 171,
+      "Fibroblast": 55,
+      "Myeloid cell": 28
+    }
+  },
+  {
+    "sample": "ATC09",
+    "source_sample": "ATC09",
+    "raw_cells": 2091,
+    "annotated_cells": 2091,
+    "gene_rows": 38224,
+    "median_UMI": 6219.0,
+    "median_detected_genes": 2064.0,
+    "median_mito_fraction": 0.02424810378656983,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Fibroblast": 426,
+      "Malignant cell": 933,
+      "T cell": 468,
+      "B cell": 12,
+      "Myeloid cell": 227,
+      "NK cell": 18,
+      "Endothelial cell": 7
+    }
+  },
+  {
+    "sample": "ATC10",
+    "source_sample": "ATC10",
+    "raw_cells": 6525,
+    "annotated_cells": 6525,
+    "gene_rows": 38224,
+    "median_UMI": 5037.0,
+    "median_detected_genes": 1862.0,
+    "median_mito_fraction": 0.030715396578538102,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "T cell": 5717,
+      "B cell": 461,
+      "NK cell": 150,
+      "Myeloid cell": 127,
+      "Malignant cell": 70
+    }
+  },
+  {
+    "sample": "ATC11",
+    "source_sample": "ATC11",
+    "raw_cells": 3226,
+    "annotated_cells": 3226,
+    "gene_rows": 38224,
+    "median_UMI": 4545.0,
+    "median_detected_genes": 1453.5,
+    "median_mito_fraction": 0.03897944455281546,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "T cell": 2058,
+      "NK cell": 131,
+      "Myeloid cell": 794,
+      "Malignant cell": 200,
+      "B cell": 43
+    }
+  },
+  {
+    "sample": "ATC12",
+    "source_sample": "ATC12",
+    "raw_cells": 1789,
+    "annotated_cells": 1789,
+    "gene_rows": 38224,
+    "median_UMI": 13040.0,
+    "median_detected_genes": 3224.0,
+    "median_mito_fraction": 0.03860112174199934,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Myeloid cell": 167,
+      "Malignant cell": 1395,
+      "T cell": 200,
+      "Endothelial cell": 16,
+      "NK cell": 11
+    }
+  },
+  {
+    "sample": "ATC13",
+    "source_sample": "ATC13",
+    "raw_cells": 5017,
+    "annotated_cells": 5017,
+    "gene_rows": 38224,
+    "median_UMI": 7064.0,
+    "median_detected_genes": 2478.0,
+    "median_mito_fraction": 0.0769990571544022,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Malignant cell": 3824,
+      "Myeloid cell": 691,
+      "Endothelial cell": 94,
+      "T cell": 258,
+      "Fibroblast": 134,
+      "NK cell": 16
+    }
+  },
+  {
+    "sample": "ATC14",
+    "source_sample": "ATC14",
+    "raw_cells": 2174,
+    "annotated_cells": 2174,
+    "gene_rows": 38224,
+    "median_UMI": 9290.0,
+    "median_detected_genes": 2585.5,
+    "median_mito_fraction": 0.11095634161789976,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Myeloid cell": 1863,
+      "T cell": 225,
+      "Fibroblast": 13,
+      "NK cell": 23,
+      "B cell": 27,
+      "Malignant cell": 23
+    }
+  },
+  {
+    "sample": "ATC15",
+    "source_sample": "ATC15",
+    "raw_cells": 2049,
+    "annotated_cells": 2049,
+    "gene_rows": 38224,
+    "median_UMI": 4560.0,
+    "median_detected_genes": 1684.0,
+    "median_mito_fraction": 0.09185837820199054,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Myeloid cell": 255,
+      "T cell": 1576,
+      "B cell": 104,
+      "Malignant cell": 56,
+      "NK cell": 58
+    }
+  },
+  {
+    "sample": "ATC17",
+    "source_sample": "ATC17",
+    "raw_cells": 2071,
+    "annotated_cells": 2071,
+    "gene_rows": 38224,
+    "median_UMI": 3542.0,
+    "median_detected_genes": 1492.0,
+    "median_mito_fraction": 0.03462077246347809,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "T cell": 1634,
+      "Myeloid cell": 261,
+      "B cell": 63,
+      "NK cell": 104,
+      "Malignant cell": 9
+    }
+  },
+  {
+    "sample": "ATC18T",
+    "source_sample": "ATC18",
+    "raw_cells": 4417,
+    "annotated_cells": 4417,
+    "gene_rows": 38224,
+    "median_UMI": 4463.0,
+    "median_detected_genes": 1703.0,
+    "median_mito_fraction": 0.036874033543475675,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "T cell": 3543,
+      "Myeloid cell": 379,
+      "Fibroblast": 122,
+      "B cell": 195,
+      "NK cell": 178
+    }
+  },
+  {
+    "sample": "NORM18",
+    "source_sample": "NORM18",
+    "raw_cells": 2476,
+    "annotated_cells": 2476,
+    "gene_rows": 38224,
+    "median_UMI": 3904.5,
+    "median_detected_genes": 1340.0,
+    "median_mito_fraction": 0.0664685049329623,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "T cell": 1405,
+      "Myeloid cell": 65,
+      "B cell": 758,
+      "Epithelial cell": 127,
+      "NK cell": 97,
+      "Endothelial cell": 18,
+      "Fibroblast": 6
+    }
+  },
+  {
+    "sample": "NORM19",
+    "source_sample": "NORM19",
+    "raw_cells": 1170,
+    "annotated_cells": 1170,
+    "gene_rows": 38224,
+    "median_UMI": 2307.0,
+    "median_detected_genes": 979.5,
+    "median_mito_fraction": 0.04483341455125987,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "Epithelial cell": 297,
+      "T cell": 465,
+      "NK cell": 73,
+      "B cell": 228,
+      "Myeloid cell": 54,
+      "Endothelial cell": 53
+    }
+  },
+  {
+    "sample": "NORM20",
+    "source_sample": "NORM20",
+    "raw_cells": 1989,
+    "annotated_cells": 1989,
+    "gene_rows": 38224,
+    "median_UMI": 4983.0,
+    "median_detected_genes": 1628.0,
+    "median_mito_fraction": 0.11681518791166215,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "T cell": 1264,
+      "B cell": 551,
+      "Epithelial cell": 29,
+      "Myeloid cell": 79,
+      "Endothelial cell": 18,
+      "NK cell": 48
+    }
+  },
+  {
+    "sample": "NORM21",
+    "source_sample": "NORM21",
+    "raw_cells": 254,
+    "annotated_cells": 254,
+    "gene_rows": 38224,
+    "median_UMI": 8410.0,
+    "median_detected_genes": 2582.0,
+    "median_mito_fraction": 0.08779758882522978,
+    "missing_planned_genes": [],
+    "counts_by_annotation": {
+      "T cell": 204,
+      "Myeloid cell": 26,
+      "Epithelial cell": 9,
+      "NK cell": 8,
+      "Endothelial cell": 3,
+      "B cell": 4
+    }
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "name": "GSE193581_celltype_annotation.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193581/suppl/GSE193581_celltype_annotation.txt.gz",
+    "download_date": "2026-11-22",
+    "bytes": 414440,
+    "sha256": "3e8545b07386e0339ef3694ea2617b5d0c054ca61f8e1c8ae7bf5ce721a849b0"
+  },
+  {
+    "name": "GSE193581_RAW.tar",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193581/suppl/GSE193581_RAW.tar",
+    "download_date": "2026-11-22",
+    "bytes": 188917760,
+    "sha256": "0e401bf15bad060fac9f645e1c22a2279bcd59b35879c47dcf48e4a7781f4311"
+  },
+  {
+    "name": "GSE193581_family.soft.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193581/soft/GSE193581_family.soft.gz",
+    "download_date": "2026-11-22",
+    "bytes": 4608,
+    "sha256": "9dc870b94ffbfdd447fb7ace31e78e78b95c4910cee468ebe9ea0051e97bc395"
+  },
+  {
+    "name": "GSE33630_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE33nnn/GSE33630/matrix/GSE33630_series_matrix.txt.gz",
+    "download_date": "2026-11-22",
+    "bytes": 31398276,
+    "sha256": "5934e01a1c2a600d8ce7f318c6d75954161b7d58ad37777314408968787c3537"
+  },
+  {
+    "name": "GSE65144_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE65nnn/GSE65144/matrix/GSE65144_series_matrix.txt.gz",
+    "download_date": "2026-11-22",
+    "bytes": 5940070,
+    "sha256": "9c81963b5e006a9699976184527b8eb159c031c601a12801cdcd601065937d8d"
+  },
+  {
+    "name": "GPL570.annot.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+    "download_date": "2026-11-22",
+    "bytes": 8471521,
+    "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+  },
+  {
+    "name": "GSE76039_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE76nnn/GSE76039/matrix/GSE76039_series_matrix.txt.gz",
+    "download_date": "2026-11-22",
+    "bytes": 7240015,
+    "sha256": "b5c5d68fd23e1f4f9b637a4261551cf4f74cd9918a6e6e66cc6b688fd39a4af0"
+  }
+]

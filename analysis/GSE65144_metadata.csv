@@ -1,0 +1,26 @@
+sample,title,histology,characteristics
+GSM1588026,T1,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype N/A | matched/unmatched: unmatched
+GSM1588027,T2,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype N/A | matched/unmatched: unmatched
+GSM1588028,T4,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype spindle cell | matched/unmatched: unmatched
+GSM1588029,T6,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype spindle/giant cell | matched/unmatched: unmatched
+GSM1588030,T7,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype spindle cell | matched/unmatched: unmatched
+GSM1588031,T8,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype spindle cell | matched/unmatched: unmatched
+GSM1588032,T10,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype spindle/squamoid cell | matched/unmatched: unmatched
+GSM1588033,T11,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype squamoid cell | matched/unmatched: unmatched
+GSM1588034,T12,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype spindle cell | matched/unmatched: unmatched
+GSM1588035,T14,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype spindle cell | matched/unmatched: matched to N14
+GSM1588036,T15,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype squamoid/giant cell | matched/unmatched: unmatched
+GSM1588037,T16,ATC,tissue type: anaplastic thyroid carcinoma (ATC) | tissue subtype: subtype spindle cell | matched/unmatched: matched to N16
+GSM1588038,N1,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588039,N2,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588040,N3,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588041,N5,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588042,N6,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588043,N8,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588044,N9,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588045,N11,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588046,N12,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588047,N14,Normal,tissue type: normal thyroid | matched/unmatched: matched to T14 | 
+GSM1588048,N15,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 
+GSM1588049,N16,Normal,tissue type: normal thyroid | matched/unmatched: matched to T16 | 
+GSM1588050,N18,Normal,tissue type: normal thyroid | matched/unmatched: unmatched | 

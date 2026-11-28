@@ -1,0 +1,26 @@
+{
+  "dataset": "GSE65144",
+  "samples": 25,
+  "histology": {
+    "ATC": 12,
+    "Normal": 13
+  },
+  "raw_quantiles": [
+    0.08069298,
+    2.16519644,
+    124.6837,
+    14409.00120000002,
+    1024187.0
+  ],
+  "transform": "log2(MAS5 intensity + 1)",
+  "processed_probes": 54675,
+  "selected_probes": 119,
+  "genes_available": 44,
+  "missing_planned_genes": [],
+  "data_processing": [
+    "Raw data was processed by MAS.5 (Affymetrix) and analyzed using GeneSpring GX10"
+  ],
+  "pubmed_ids": [
+    "25675381"
+  ]
+}

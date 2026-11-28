@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+# Raw downloads and generated figures
+data/*
+!data/download_manifest.json
+figures/
+
+# Run reports
+independent_statistics_recalculation.json
+posthoc/independent_statistics_audit.json
+posthoc/tumor_only_scaling_diagnostic.json

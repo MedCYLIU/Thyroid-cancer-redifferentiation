@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://dm5migu4zj3pb.cloudfront.net/manuscripts/85000/85271/JCI85271.sdt1.xlsx",
+    "file": "JCI85271.sdt1.xlsx",
+    "retrieved_utc": "2026-11-23T04:32:58.496626+00:00",
+    "bytes": 31632,
+    "sha256": "7412c81263d1e54d7fac381b49181728e3b5fddfad1d01c6067d9de16048fa5b"
+  },
+  {
+    "url": "https://dm5migu4zj3pb.cloudfront.net/manuscripts/85000/85271/JCI85271.sdt9.xlsx",
+    "file": "JCI85271.sdt9.xlsx",
+    "retrieved_utc": "2026-11-23T04:32:58.014698+00:00",
+    "bytes": 26781,
+    "sha256": "b0c002bce67d770efcaab6ceece3e1cff949ea31a89d748e14a1dd1e17b6c33c"
+  }
+]

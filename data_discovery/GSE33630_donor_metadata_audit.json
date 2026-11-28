@@ -1,0 +1,496 @@
+{
+  "clinical_rows": 95,
+  "clinical_rows_joined_to_matrix": 94,
+  "unjoined_rows": [
+    {
+      "file": "691_T_Plus.CEL",
+      "GSM": "",
+      "bank": "S691E"
+    }
+  ],
+  "unique_PTC_or_normal_bank_ids": 50,
+  "matched_pairs": 44,
+  "PTC_age_at_operation_range_years": [
+    7.7,
+    24.55
+  ],
+  "sampling_confounding": "PTC/normal specimens came from the Ukrainian Chernobyl Tissue Bank; ATCs came from France/Belgium. Histology is confounded with source and age. The data are not longitudinal.",
+  "bank_to_samples": {
+    "S1030E": [
+      {
+        "GSM": "GSM831808",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831759",
+        "type": "Tumor"
+      }
+    ],
+    "S103E": [
+      {
+        "GSM": "GSM831809",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831760",
+        "type": "Tumor"
+      }
+    ],
+    "S1053E": [
+      {
+        "GSM": "GSM831810",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831761",
+        "type": "Tumor"
+      }
+    ],
+    "S1144E": [
+      {
+        "GSM": "GSM831811",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831762",
+        "type": "Tumor"
+      }
+    ],
+    "S1175E": [
+      {
+        "GSM": "GSM831812",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831763",
+        "type": "Tumor"
+      }
+    ],
+    "S1190E": [
+      {
+        "GSM": "GSM831813",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831764",
+        "type": "Tumor"
+      }
+    ],
+    "S1208E": [
+      {
+        "GSM": "GSM831814",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831765",
+        "type": "Tumor"
+      }
+    ],
+    "S1224E": [
+      {
+        "GSM": "GSM831815",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831766",
+        "type": "Tumor"
+      }
+    ],
+    "S1243E": [
+      {
+        "GSM": "GSM831816",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831767",
+        "type": "Tumor"
+      }
+    ],
+    "S1247E": [
+      {
+        "GSM": "GSM831817",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831768",
+        "type": "Tumor"
+      }
+    ],
+    "S130E": [
+      {
+        "GSM": "GSM831818",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831769",
+        "type": "Tumor"
+      }
+    ],
+    "S1319E": [
+      {
+        "GSM": "GSM831819",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831770",
+        "type": "Tumor"
+      }
+    ],
+    "S1328E": [
+      {
+        "GSM": "GSM831820",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831771",
+        "type": "Tumor"
+      }
+    ],
+    "S1337E": [
+      {
+        "GSM": "GSM831821",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831772",
+        "type": "Tumor"
+      }
+    ],
+    "S1367E": [
+      {
+        "GSM": "GSM831822",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831773",
+        "type": "Tumor"
+      }
+    ],
+    "S1426E": [
+      {
+        "GSM": "GSM831823",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831774",
+        "type": "Tumor"
+      }
+    ],
+    "S144E": [
+      {
+        "GSM": "GSM831824",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831775",
+        "type": "Tumor"
+      }
+    ],
+    "S145E": [
+      {
+        "GSM": "GSM831825",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831776",
+        "type": "Tumor"
+      }
+    ],
+    "S147E": [
+      {
+        "GSM": "GSM831826",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831777",
+        "type": "Tumor"
+      }
+    ],
+    "S1486E": [
+      {
+        "GSM": "GSM831827",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831778",
+        "type": "Tumor"
+      }
+    ],
+    "S1502E": [
+      {
+        "GSM": "GSM831828",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831779",
+        "type": "Tumor"
+      }
+    ],
+    "S165E": [
+      {
+        "GSM": "GSM831829",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831780",
+        "type": "Tumor"
+      }
+    ],
+    "S242E": [
+      {
+        "GSM": "GSM831830",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831781",
+        "type": "Tumor"
+      }
+    ],
+    "S243E": [
+      {
+        "GSM": "GSM831831",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831782",
+        "type": "Tumor"
+      }
+    ],
+    "S249E": [
+      {
+        "GSM": "GSM831832",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831783",
+        "type": "Tumor"
+      }
+    ],
+    "S307E": [
+      {
+        "GSM": "GSM831833",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831784",
+        "type": "Tumor"
+      }
+    ],
+    "S343E": [
+      {
+        "GSM": "GSM831834",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831785",
+        "type": "Tumor"
+      }
+    ],
+    "S366E": [
+      {
+        "GSM": "GSM831835",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831786",
+        "type": "Tumor"
+      }
+    ],
+    "S411E": [
+      {
+        "GSM": "GSM831787",
+        "type": "Tumor"
+      }
+    ],
+    "S446E": [
+      {
+        "GSM": "GSM831836",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831788",
+        "type": "Tumor"
+      }
+    ],
+    "S465E": [
+      {
+        "GSM": "GSM831789",
+        "type": "Tumor"
+      }
+    ],
+    "S501E": [
+      {
+        "GSM": "GSM831837",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831790",
+        "type": "Tumor"
+      }
+    ],
+    "S502E": [
+      {
+        "GSM": "GSM831838",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831791",
+        "type": "Tumor"
+      }
+    ],
+    "S515E": [
+      {
+        "GSM": "GSM831839",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831792",
+        "type": "Tumor"
+      }
+    ],
+    "S557E": [
+      {
+        "GSM": "GSM831793",
+        "type": "Tumor"
+      }
+    ],
+    "S574E": [
+      {
+        "GSM": "GSM831840",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831794",
+        "type": "Tumor"
+      }
+    ],
+    "S601E": [
+      {
+        "GSM": "GSM831841",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831795",
+        "type": "Tumor"
+      }
+    ],
+    "S607E": [
+      {
+        "GSM": "GSM831796",
+        "type": "Tumor"
+      }
+    ],
+    "S615E": [
+      {
+        "GSM": "GSM831842",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831797",
+        "type": "Tumor"
+      }
+    ],
+    "S686E": [
+      {
+        "GSM": "GSM831843",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831798",
+        "type": "Tumor"
+      }
+    ],
+    "S691E": [
+      {
+        "GSM": "GSM831844",
+        "type": "Normal"
+      }
+    ],
+    "S710E": [
+      {
+        "GSM": "GSM831845",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831799",
+        "type": "Tumor"
+      }
+    ],
+    "S752E": [
+      {
+        "GSM": "GSM831800",
+        "type": "Tumor"
+      }
+    ],
+    "S758E": [
+      {
+        "GSM": "GSM831846",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831801",
+        "type": "Tumor"
+      }
+    ],
+    "S771E": [
+      {
+        "GSM": "GSM831847",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831802",
+        "type": "Tumor"
+      }
+    ],
+    "S886E": [
+      {
+        "GSM": "GSM831848",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831803",
+        "type": "Tumor"
+      }
+    ],
+    "S905E": [
+      {
+        "GSM": "GSM831849",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831804",
+        "type": "Tumor"
+      }
+    ],
+    "S939E": [
+      {
+        "GSM": "GSM831850",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831805",
+        "type": "Tumor"
+      }
+    ],
+    "S954E": [
+      {
+        "GSM": "GSM831851",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831806",
+        "type": "Tumor"
+      }
+    ],
+    "S964E": [
+      {
+        "GSM": "GSM831852",
+        "type": "Normal"
+      },
+      {
+        "GSM": "GSM831807",
+        "type": "Tumor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "analysis_date": "2026-11-23",
+  "seed": 20261122,
+  "bootstrap_draws": 2000,
+  "permutations": 10000,
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1"
+  },
+  "primary_sc_donors": 11,
+  "primary_sc_histology": {
+    "ATC": 6,
+    "PTC": 5
+  },
+  "all_annotated_cells": 71831,
+  "bulk_samples": {
+    "GSE33630": 105,
+    "GSE65144": 25,
+    "GSE76039": 37
+  },
+  "analysis_type": "Exploratory observational secondary reanalysis; no causal, treatment or prognostic inference"
+}

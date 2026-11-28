@@ -1,0 +1,250 @@
+{
+  "annotation_header_as_released": [
+    "sample ID",
+    "celltype"
+  ],
+  "note": "Header has two fields while each data row has barcode, sample, cell type; read explicit three-column names.",
+  "n_unique_barcodes": 71831,
+  "n_tissue_samples": 23,
+  "n_unique_donors": 20,
+  "celltypes": [
+    "B cell",
+    "Endothelial cell",
+    "Epithelial cell",
+    "Fibroblast",
+    "Malignant cell",
+    "Myeloid cell",
+    "NK cell",
+    "T cell"
+  ],
+  "cell_counts_by_sample": {
+    "NORM20": {
+      "T cell": 1264,
+      "B cell": 551,
+      "Epithelial cell": 29,
+      "Myeloid cell": 79,
+      "Endothelial cell": 18,
+      "NK cell": 48
+    },
+    "NORM21": {
+      "T cell": 204,
+      "Myeloid cell": 26,
+      "Epithelial cell": 9,
+      "NK cell": 8,
+      "Endothelial cell": 3,
+      "B cell": 4
+    },
+    "NORM03": {
+      "T cell": 563,
+      "Epithelial cell": 168,
+      "NK cell": 42,
+      "Myeloid cell": 35
+    },
+    "NORM07": {
+      "NK cell": 100,
+      "T cell": 1160,
+      "Endothelial cell": 29,
+      "Epithelial cell": 165,
+      "Myeloid cell": 316,
+      "B cell": 42
+    },
+    "NORM19": {
+      "Epithelial cell": 297,
+      "T cell": 465,
+      "NK cell": 73,
+      "B cell": 228,
+      "Myeloid cell": 54,
+      "Endothelial cell": 53
+    },
+    "NORM18": {
+      "T cell": 1405,
+      "Myeloid cell": 65,
+      "B cell": 758,
+      "Epithelial cell": 127,
+      "NK cell": 97,
+      "Endothelial cell": 18,
+      "Fibroblast": 6
+    },
+    "PTC01": {
+      "Malignant cell": 3630,
+      "NK cell": 156,
+      "T cell": 536,
+      "Fibroblast": 126,
+      "B cell": 53,
+      "Myeloid cell": 776,
+      "Endothelial cell": 266
+    },
+    "PTC02": {
+      "B cell": 931,
+      "T cell": 1850,
+      "NK cell": 33,
+      "Myeloid cell": 41
+    },
+    "PTC03": {
+      "Myeloid cell": 470,
+      "Malignant cell": 160,
+      "T cell": 282,
+      "NK cell": 58,
+      "Fibroblast": 26
+    },
+    "PTC04": {
+      "Malignant cell": 1601,
+      "Fibroblast": 60,
+      "Myeloid cell": 781,
+      "T cell": 197,
+      "Endothelial cell": 103,
+      "NK cell": 54
+    },
+    "PTC05": {
+      "Malignant cell": 760,
+      "T cell": 761,
+      "Myeloid cell": 1126,
+      "NK cell": 44,
+      "B cell": 20,
+      "Fibroblast": 16,
+      "Endothelial cell": 15
+    },
+    "PTC06": {
+      "Myeloid cell": 1585,
+      "T cell": 841,
+      "Malignant cell": 457,
+      "B cell": 57,
+      "NK cell": 138,
+      "Endothelial cell": 31
+    },
+    "PTC07": {
+      "Malignant cell": 2696,
+      "Myeloid cell": 2750,
+      "T cell": 987,
+      "Fibroblast": 71,
+      "NK cell": 128,
+      "Endothelial cell": 214,
+      "Epithelial cell": 31,
+      "B cell": 51
+    },
+    "ATC08": {
+      "T cell": 8257,
+      "Malignant cell": 235,
+      "NK cell": 248,
+      "B cell": 171,
+      "Fibroblast": 55,
+      "Myeloid cell": 28
+    },
+    "ATC09": {
+      "Fibroblast": 426,
+      "Malignant cell": 933,
+      "T cell": 468,
+      "B cell": 12,
+      "Myeloid cell": 227,
+      "NK cell": 18,
+      "Endothelial cell": 7
+    },
+    "ATC10": {
+      "T cell": 5717,
+      "B cell": 461,
+      "NK cell": 150,
+      "Myeloid cell": 127,
+      "Malignant cell": 70
+    },
+    "ATC11": {
+      "T cell": 2058,
+      "NK cell": 131,
+      "Myeloid cell": 794,
+      "Malignant cell": 200,
+      "B cell": 43
+    },
+    "ATC12": {
+      "Myeloid cell": 167,
+      "Malignant cell": 1395,
+      "T cell": 200,
+      "Endothelial cell": 16,
+      "NK cell": 11
+    },
+    "ATC13": {
+      "Malignant cell": 3824,
+      "Myeloid cell": 691,
+      "Endothelial cell": 94,
+      "T cell": 258,
+      "Fibroblast": 134,
+      "NK cell": 16
+    },
+    "ATC14": {
+      "Myeloid cell": 1863,
+      "T cell": 225,
+      "Fibroblast": 13,
+      "NK cell": 23,
+      "B cell": 27,
+      "Malignant cell": 23
+    },
+    "ATC15": {
+      "Myeloid cell": 255,
+      "T cell": 1576,
+      "B cell": 104,
+      "Malignant cell": 56,
+      "NK cell": 58
+    },
+    "ATC17": {
+      "T cell": 1634,
+      "Myeloid cell": 261,
+      "B cell": 63,
+      "NK cell": 104,
+      "Malignant cell": 9
+    },
+    "ATC18T": {
+      "T cell": 3543,
+      "Myeloid cell": 379,
+      "Fibroblast": 122,
+      "B cell": 195,
+      "NK cell": 178
+    }
+  },
+  "eligible_untreated_malignant_by_threshold": {
+    "30": [
+      "PTC01",
+      "PTC04",
+      "PTC05",
+      "PTC06",
+      "PTC07",
+      "ATC09",
+      "ATC10",
+      "ATC11",
+      "ATC12",
+      "ATC13",
+      "ATC15"
+    ],
+    "50": [
+      "PTC01",
+      "PTC04",
+      "PTC05",
+      "PTC06",
+      "PTC07",
+      "ATC09",
+      "ATC10",
+      "ATC11",
+      "ATC12",
+      "ATC13",
+      "ATC15"
+    ],
+    "100": [
+      "PTC01",
+      "PTC04",
+      "PTC05",
+      "PTC06",
+      "PTC07",
+      "ATC09",
+      "ATC11",
+      "ATC12",
+      "ATC13"
+    ]
+  },
+  "all_epithelial_sensitivity_difference": "Among tumor samples, only PTC07 adds Epithelial cells (31). This is a narrow sensitivity check, not an independent reassessment of malignant identity.",
+  "supplemental_table_2_warning": "Table S2 final TFC/PTC/iATC/mATC columns are molecular-subtype predictions and do not reproduce broad released Malignant cell labels. Do not interchange these annotation levels.",
+  "ATC18_matrix_prefix_audit": {
+    "raw_prefix": "ATC18_",
+    "annotation_prefix": "ATC18T_",
+    "raw_header_barcodes": 4417,
+    "annotation_barcodes": 4417,
+    "one_to_one_matched_after_prefix_conversion": 4417,
+    "unmatched": 0
+  }
+}
